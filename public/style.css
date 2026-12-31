@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+:root{font:15px "Segoe UI",Arial,sans-serif;color:#151f39;--blue:#365bf5}
+body{margin:0;background:radial-gradient(ellipse at center,#eff4ff,transparent 70%),#f7f9fe}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.defs{position:absolute;width:0;height:0}
+header,strong,small,footer,button,.bar,#compose{display:flex;align-items:center;gap:9px}
+header{justify-content:space-between;padding:25px 5%}
+header strong{font-size:23px;letter-spacing:-1px}
+strong svg{width:35px;height:35px;stroke:none}
+small,footer,p,span{color:#66728b}
+small{font-weight:500}
+small svg,footer svg{width:16px;height:16px}
+small svg{color:var(--blue)}
+main{display:grid;justify-items:center;align-content:center;min-height:calc(100dvh - 85px);padding:12px 16px 54px}
+section{width:min(446px,100%);background:white;padding:28px 36px 36px;border:1px solid #e1e6f1;border-radius:25px;box-shadow:0 18px 55px #26467c0d,0 3px 9px #26467c05;text-align:center}
+.art{width:100%;height:104px}
+h1{font-size:33px;letter-spacing:-1.3px;margin:5px 0 6px}
+p{margin:0 0 26px}
+.tabs{display:flex;background:#f1f4fa;border-radius:12px;padding:4px}
+button,input{font:inherit;color:inherit;border:none;border-radius:10px;background:transparent;min-width:0}
+button{justify-content:center;cursor:pointer;font-size:14px;font-weight:600;height:40px;color:#606e88}
+button:hover{color:var(--blue);background:#ecf2ff}
+.tabs button{flex:1}
+[aria-pressed=true]{color:var(--blue);background:white;box-shadow:0 1px 5px #1427551a}
+label{display:block;text-align:left;font-size:14px;font-weight:600;margin:21px 0 8px}
+span{font-weight:400}
+input{width:100%;border:1px solid #dbe1ed;height:50px;padding:0 14px}
+input::placeholder{color:#8995aa}
+:focus-visible{outline:2px solid #819aff}
+.field{position:relative}
+input:read-only{background:#f6f8ff;color:#2648d5;font:600 16px Consolas,monospace;padding-right:45px}
+#duplicate{position:absolute;right:6px;top:5px;width:40px;color:var(--blue)}
+.primary{background:var(--blue);color:white;font-size:16px;height:51px;box-shadow:0 4px 10px #3056ed24}
+.primary:hover{background:#274ad9;color:white}
+.primary:disabled{opacity:.6}
+#entry .primary{width:100%;margin-top:26px}
+b{font-weight:600}
+footer{margin-top:23px;font-size:13px}
+output{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#16213b;color:white;border-radius:12px;padding:12px 18px;text-align:center}
+#chat{width:min(680px,100%);text-align:left}
+.bar strong{margin-right:auto;font-size:18px}
+#invite{color:var(--blue)}
+#leave{color:#bc3948}
+#count{font-size:13px;margin-bottom:12px}
+#messages{height:52dvh;overflow:auto;border-block:1px solid #edf0f6;margin-bottom:16px;padding:12px 0}
+article{width:fit-content;max-width:80%;padding:10px 15px;border-radius:16px;background:#f0f3fa;margin:8px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+article b{display:block;font-size:12px;margin-bottom:4px}
+.mine{margin-left:auto;background:var(--blue);color:white}
+#compose button{padding:0 20px}
+[hidden]{display:none}
+@media(max-width:520px),(max-height:780px){section{padding:20px}header{padding:16px}header strong{font-size:19px}small{font-size:11px;gap:4px}.art{height:76px}main{min-height:calc(100dvh - 67px);padding-bottom:24px}input:read-only{font-size:14px}.bar strong{font-size:15px}}
+.presence{text-align:center;color:#66728b;font-size:13px;margin:14px 0;overflow-wrap:anywhere}
+#tools,#draft{display:flex;align-items:center;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+#tools[hidden],#draft[hidden]{display:none}
+#tools button,#draft button{font-size:13px;gap:5px;color:#3654be;padding:0 7px}
+#draft{padding:6px;background:#f4f7ff;border-radius:12px}
+#info{flex:1;overflow-wrap:anywhere;font-size:13px}
+#preview{max-width:100%;height:36px}
+#share{background:#365bf5;color:white!important}
+article img,article video,article audio{max-width:min(100%,440px);max-height:34vh;border-radius:9px}
+article a{color:inherit}
+#messages{height:clamp(150px,44dvh,540px)}
+@media(max-width:400px){#tools button{padding:0 3px;font-size:12px}#tools svg{width:15px}}
